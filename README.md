@@ -1,22 +1,21 @@
 # Automated Potted Plant Watering Controller 🪴
 
 ## Overview
-Bare-metal embedded C firmware running on an STM32 NUCLEO-F446RE to automate potted plant watering. This includes hardware fault protection, and real-time I2C LCD/ UART diagnostics. This will monitors soil moisture levels and delivers water to plants when needed, preventing both overwatering and underwatering! 
+Bare-metal embedded C firmware running on an STM32 NUCLEO-F446RE to automate potted plant watering. This includes hardware fault protection, and real-time UART diagnostics. This will monitors soil moisture levels and delivers water to plants when needed, preventing both overwatering and underwatering! 
 
-## Schematic
-
-<img width="2245" height="1587" alt="schematic for plant watering system" src="https://github.com/user-attachments/assets/574b621b-5120-4020-a8ad-f0c8aee05887" />
+## Circuit Schematic⚙️
 
 
-## Bill Of Materials
+<img width="1123" height="794" alt="schematic-smart-schematic" src="https://github.com/user-attachments/assets/03b77697-39b6-42e4-b5ba-9bb0420386d2" />
+
+
+
+## Bill Of Materials 🪛
 
 * STMicroelectronics NUCLEO-F446RE
 * Soil Moisture Sensor 
 * Water Level Sensor
-* LCD 1602 Display
-* 5V 1-Channel Relay
-* 1N4007 Flyback Diode
-* 10K Potentiometer
-* 220 Resistor
-* Pulaco DC 5V Mini Submersible Water Pump 
-
+* L293D Motor Driver IC
+* ELEGOO Breadboard Power Supply Module (5V) + 9V Power Adapter
+* Solderless USB-A Female Screw-Terminal Adapter
+* Pulaco DC 5V Mini Submersible Water Pump
